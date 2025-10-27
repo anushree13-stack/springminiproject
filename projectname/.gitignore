@@ -1,0 +1,32 @@
+# Maven target directory
+target/
+
+# Eclipse/STS project files
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA project files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.tmp
+
+# Ignore Maven wrapper files if not needed
+.mvn/
+mvnw
+mvnw.cmd
